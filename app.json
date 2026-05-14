@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "SafeLabel AI",
+    "slug": "safelabel-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "safelabel",
+    "sdkVersion": "54.0.0",  
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F8FAFC"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.safelabel.ai"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F8FAFC"
+      },
+      "package": "com.safelabel.ai"
+    },
+    "plugins": [
+      "expo-asset",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "성분표를 촬영하기 위해 카메라에 접근합니다."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "성분표 이미지를 불러오기 위해 사진 라이브러리에 접근합니다."
+        }
+      ]
+    ]
+  }
+}
